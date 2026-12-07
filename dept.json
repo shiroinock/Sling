@@ -1,0 +1,497 @@
+{
+  "lockfile": "./pnpm-lock.yaml",
+  "format": "pnpm-lock.yaml",
+  "weights": {
+    "major": 30,
+    "minor": 3,
+    "patch": 1
+  },
+  "total": 220,
+  "lag": {
+    "major": 2,
+    "minor": 26,
+    "patch": 82
+  },
+  "packages": 34,
+  "outdated": 19,
+  "errors": 0,
+  "libyear": 2.0465332281288817,
+  "rows": [
+    {
+      "name": "@types/node",
+      "package": "@types/node",
+      "kind": "dev",
+      "current": "24.19.2",
+      "latest": "26.6.11",
+      "lag": {
+        "major": 2,
+        "minor": 15,
+        "patch": 52
+      },
+      "score": 157,
+      "libyear": 0.1293740335133217
+    },
+    {
+      "name": "lucide-react",
+      "package": "lucide-react",
+      "kind": "dev",
+      "current": "1.78.0",
+      "latest": "1.88.0",
+      "lag": {
+        "major": 0,
+        "minor": 10,
+        "patch": 0
+      },
+      "score": 30,
+      "libyear": 0.032845653661875425
+    },
+    {
+      "name": "vite",
+      "package": "vite",
+      "kind": "dev",
+      "current": "8.3.8",
+      "latest": "8.4.1",
+      "lag": {
+        "major": 0,
+        "minor": 1,
+        "patch": 1
+      },
+      "score": 4,
+      "libyear": 0.05756397824929653
+    },
+    {
+      "name": "@types/react",
+      "package": "@types/react",
+      "kind": "dev",
+      "current": "19.3.0",
+      "latest": "19.3.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 3
+      },
+      "score": 3,
+      "libyear": 0.21041337110553401
+    },
+    {
+      "name": "@biomejs/biome",
+      "package": "@biomejs/biome",
+      "kind": "dev",
+      "current": "2.6.8",
+      "latest": "2.6.10",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.048687891347884496
+    },
+    {
+      "name": "@radix-ui/react-collapsible",
+      "package": "@radix-ui/react-collapsible",
+      "kind": "prod",
+      "current": "1.2.1",
+      "latest": "1.2.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.15076298577838618
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "package": "@radix-ui/react-dialog",
+      "kind": "prod",
+      "current": "1.3.1",
+      "latest": "1.3.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.15076361954014247
+    },
+    {
+      "name": "@radix-ui/react-label",
+      "package": "@radix-ui/react-label",
+      "kind": "prod",
+      "current": "2.1.17",
+      "latest": "2.1.19",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.1530721601135701
+    },
+    {
+      "name": "@radix-ui/react-radio-group",
+      "package": "@radix-ui/react-radio-group",
+      "kind": "prod",
+      "current": "1.5.1",
+      "latest": "1.5.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.15076380966866937
+    },
+    {
+      "name": "@radix-ui/react-scroll-area",
+      "package": "@radix-ui/react-scroll-area",
+      "kind": "prod",
+      "current": "1.4.0",
+      "latest": "1.4.2",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.15307219180165793
+    },
+    {
+      "name": "@radix-ui/react-select",
+      "package": "@radix-ui/react-select",
+      "kind": "prod",
+      "current": "2.4.1",
+      "latest": "2.4.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.150758929703146
+    },
+    {
+      "name": "@radix-ui/react-slot",
+      "package": "@radix-ui/react-slot",
+      "kind": "dev",
+      "current": "1.5.0",
+      "latest": "1.5.2",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.1530743782797171
+    },
+    {
+      "name": "@radix-ui/react-switch",
+      "package": "@radix-ui/react-switch",
+      "kind": "prod",
+      "current": "1.4.1",
+      "latest": "1.4.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.15076086267650265
+    },
+    {
+      "name": "@radix-ui/react-tabs",
+      "package": "@radix-ui/react-tabs",
+      "kind": "prod",
+      "current": "1.2.1",
+      "latest": "1.2.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.15076377798058155
+    },
+    {
+      "name": "tailwind-merge",
+      "package": "tailwind-merge",
+      "kind": "dev",
+      "current": "3.7.1",
+      "latest": "3.7.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 2
+      },
+      "score": 2,
+      "libyear": 0.03279507947372424
+    },
+    {
+      "name": "@playwright/test",
+      "package": "@playwright/test",
+      "kind": "dev",
+      "current": "1.65.1",
+      "latest": "1.65.2",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "score": 1,
+      "libyear": 0.048906158896747536
+    },
+    {
+      "name": "@vitejs/plugin-react",
+      "package": "@vitejs/plugin-react",
+      "kind": "dev",
+      "current": "6.3.0",
+      "latest": "6.3.1",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "score": 1,
+      "libyear": 0.06314310974218572
+    },
+    {
+      "name": "autoprefixer",
+      "package": "autoprefixer",
+      "kind": "dev",
+      "current": "10.7.0",
+      "latest": "10.7.1",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "score": 1,
+      "libyear": 0.022200325753542725
+    },
+    {
+      "name": "postcss",
+      "package": "postcss",
+      "kind": "dev",
+      "current": "8.5.33",
+      "latest": "8.5.34",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 1
+      },
+      "score": 1,
+      "libyear": 0.03681091084239613
+    },
+    {
+      "name": "@tailwindcss/postcss",
+      "package": "@tailwindcss/postcss",
+      "kind": "prod",
+      "current": "4.3.5",
+      "latest": "4.3.5",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "@types/file-saver",
+      "package": "@types/file-saver",
+      "kind": "dev",
+      "current": "2.0.7",
+      "latest": "2.0.7",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "@types/react-dom",
+      "package": "@types/react-dom",
+      "kind": "dev",
+      "current": "19.3.0",
+      "latest": "19.3.0",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "@types/uuid",
+      "package": "@types/uuid",
+      "kind": "dev",
+      "current": "11.0.0",
+      "latest": "11.0.0",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "class-variance-authority",
+      "package": "class-variance-authority",
+      "kind": "dev",
+      "current": "0.7.1",
+      "latest": "0.7.1",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "clsx",
+      "package": "clsx",
+      "kind": "dev",
+      "current": "2.1.1",
+      "latest": "2.1.1",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "file-saver",
+      "package": "file-saver",
+      "kind": "prod",
+      "current": "2.0.5",
+      "latest": "2.0.5",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "react",
+      "package": "react",
+      "kind": "prod",
+      "current": "19.3.1",
+      "latest": "19.3.1",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "react-dom",
+      "package": "react-dom",
+      "kind": "prod",
+      "current": "19.3.1",
+      "latest": "19.3.1",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "react-dropzone",
+      "package": "react-dropzone",
+      "kind": "prod",
+      "current": "20.2.1",
+      "latest": "20.2.1",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "tailwindcss",
+      "package": "tailwindcss",
+      "kind": "dev",
+      "current": "4.3.5",
+      "latest": "4.3.5",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "typescript",
+      "package": "typescript",
+      "kind": "dev",
+      "current": "7.0.2",
+      "latest": "7.0.2",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "uuid",
+      "package": "uuid",
+      "kind": "prod",
+      "current": "14.0.3",
+      "latest": "14.0.3",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "zod",
+      "package": "zod",
+      "kind": "prod",
+      "current": "4.6.7",
+      "latest": "4.6.7",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    },
+    {
+      "name": "zustand",
+      "package": "zustand",
+      "kind": "prod",
+      "current": "5.1.0",
+      "latest": "5.1.0",
+      "lag": {
+        "major": 0,
+        "minor": 0,
+        "patch": 0
+      },
+      "score": 0,
+      "libyear": 0.0
+    }
+  ]
+}
